@@ -6,3 +6,18 @@ Tijdens de analysefase beginnen we met het inventariseren van gegeven feedback g
 Naast het verwerken van feedback kijken we ook al vooruit naar de bouwfase. Wat voor code conventies gaan we gebruiken? Wie maakt welk onderdeel?
 
 - Mogelijk eerst testen voor analyse. Uitkomst device tests/user test -> resultaten verwerken. Bugs inventariseren en onderzoeken/reproducen. 
+
+# Ontwerpen
+Weinig tot geen ontwerpen, omdat we verder gaan waar we gebleven zijn.
+Mocht er toch een verandering gemaakt moeten worden, maken wij dit in Figma.
+
+# Bouwen
+Alle componenten die vorige sprint zijn gemaakt, voegen wij nu samen in 1 component library. Onderdeel van het maken van de component library is het opzetten van een nieuw project met Svelte.
+
+Wij maken gebruik van VS code om te coderen. Ook gebruiken wij Insomnia om de API responses te testen voordat we deze implementeren in de code.
+
+# Integreren
+De website wordt gehost met Netlify. Verder maken wij gebruik van commits om functies toe te voegen aan de codebase en mergen wij branches als er een nieuwe functie klaar is voor productie. 
+
+# Testen
+Om de website te testen maken wij gebruik van een usertest die wij op verschillende devices uitvoeren. (Lees: Desktop, Tablet & Mobile). Verder hebben wij tijdens een meeting met de opdrachtgever ook een testsessie waar de opdrachtgever de website kan testen en feedback kan geven.
