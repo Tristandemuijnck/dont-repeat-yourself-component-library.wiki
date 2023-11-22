@@ -30,4 +30,4 @@ De website wordt gehost met Netlify. Verder maken wij gebruik van commits om fun
 Mergen wordt samen gedaan en wordt gereviewed door 2 personen.
 
 # Testen
-Om de website te testen maken wij gebruik van een usertest die wij op verschillende devices uitvoeren. (Lees: Desktop, Tablet & Mobile). Verder hebben wij tijdens een meeting met de opdrachtgever ook een testsessie waar de opdrachtgever de website kan testen en feedback kan geven.
+Om de website te testen maken wij gebruik van een usertest die wij op verschillende devices uitvoeren. (Lees: Desktop, Tablet & Mobile). Ook testen we op verschillende browsers. (Firefox, chrome, safari) Verder hebben wij tijdens een meeting met de opdrachtgever ook een testsessie waar de opdrachtgever de website kan testen en feedback kan geven.
