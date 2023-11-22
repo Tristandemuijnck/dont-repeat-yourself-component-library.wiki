@@ -8,9 +8,11 @@
 
 **Demi:** Demi heeft een branch aangemaakt met de nav erin. Nav geimporteerd.
 
-**Tristan:** Tristan heeft lgin formulier opnieuw gemaakt, volgens atomic design. Uploadformulier kan via atomic design in elkaar worden gezet. Svelte project opgezet.
+**Tristan:** Tristan heeft lgin formulier opnieuw gemaakt, volgens atomic design. Uploadformulier kan via atomic design in elkaar worden gezet. Svelte project opgezet. Hij heeft ook een bestand voor de code conventies opgesteld. 
 
 * Wat ga je de komende dagen/vandaag doen?
+
+We hebben gezamelijk code conventies afgesproken, een projectboard gemaakt en de taken verdeeld.
 
 
 **Amir:** Amir gaat het werkvorm component afmaken. Verder gaat hij een branch maken en het component hierin zetten.
