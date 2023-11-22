@@ -17,7 +17,9 @@ Alle componenten die vorige sprint zijn gemaakt, voegen wij nu samen in 1 compon
 Wij maken gebruik van VS code om te coderen. Ook gebruiken wij Insomnia om de API responses te testen voordat we deze implementeren in de code.
 
 Ook maken wij gebruik van de volgende code conventies: 
-- 
+- Naming van JS variables/functions gaan volgens camelCase.
+- Css volgt BEM methode.
+- Tabbing spacing staat op 
 
 # Integreren
 De website wordt gehost met Netlify. Verder maken wij gebruik van commits om functies toe te voegen aan de codebase en mergen wij branches als er een nieuwe functie klaar is voor productie. 
