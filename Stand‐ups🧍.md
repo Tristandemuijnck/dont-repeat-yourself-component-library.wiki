@@ -27,6 +27,10 @@
 
 **Tristan:**
 
+* Wat gaan we doen met Atomic design?
+
+
+
 ## 24 november 2023
 
 * Wat heb je gister gedaan?
