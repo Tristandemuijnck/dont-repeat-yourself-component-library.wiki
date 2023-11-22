@@ -21,6 +21,8 @@ Ook maken wij gebruik van de volgende code conventies:
 - Css volgt BEM methode.
 - Tabbing spacing staat op 4 spaces
 - Gebruik maken van semi-colons.
+- Comments schrijven bij nieuwe stukjes code. Bij functies: beschrijf wat de functie doet in 1 line en schrijf regelmatig comments als er iets wordt toegevoegd aan de functie. Bij nieuwe section html: Beschrijf wat de section inhoud, kort en bondig.
+- Vaste structuur van CSS met behulp van stylelint.
 
 # Integreren
 De website wordt gehost met Netlify. Verder maken wij gebruik van commits om functies toe te voegen aan de codebase en mergen wij branches als er een nieuwe functie klaar is voor productie. 
