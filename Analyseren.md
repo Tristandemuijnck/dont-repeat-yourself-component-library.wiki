@@ -9,3 +9,4 @@ Ontvangen feedback:
 - Optie om pdf bestanden toe te voegen duidelijk maken. Max 3 bestanden. (Uploadformulier)
 - Video input file moet verplicht zijn om in te vullen. (Uploadformulier)
 - Preview vak toevoegen input file. (Uploadformulier)
+- Api fields omzetten naar engels. Nederlands als weergave houden, maar engels in code gebruiken.
