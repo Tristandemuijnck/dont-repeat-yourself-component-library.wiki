@@ -26,3 +26,7 @@ Ook heb ik de connectie en benodigde session checkers voor Supabase in de code v
 [Supabase & Sessions](https://github.com/Tristandemuijnck/dont-repeat-yourself-component-library/commit/60f22089123e503fb4351fafa29cdb03eabb1de5)
 
 <img src="https://github.com/Tristandemuijnck/dont-repeat-yourself-component-library/assets/43402897/538cf83a-7a56-490e-b603-cc5ee68a4c9f" width=600>
+
+# 🗝️ Login
+De login functie omvat een formulier waar de gebruiker een email invult en het formulier verstuurd. Op het moment van versturen ontvangt de gebruiker een email met daarin een magic-link om in te loggen op de website. Dit zorgt ervoor dat er minder veiligheidsrisico's verbonden zitten aan het inloggen, omdat er geen wachtwoorden worden opgeslagen in de database.  
+
