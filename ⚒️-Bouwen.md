@@ -59,3 +59,18 @@ FormAction, formMethod en btnText zijn hierbij variables die kunnen worden aange
 ```
 Als er nu een extra formfield nodig is kan deze simpel worden toegevoegd. Deze manier van werken zorgt ervoor dat code niet onnodig herhaald wordt. Ook zorg je er zo voor dat de styling overal hetzelfde blijft en je deze makkelijk kunt aanpassen.
 
+[Login functie](https://github.com/Tristandemuijnck/dont-repeat-yourself-component-library/commit/5d20ec0b842c1cf244598ef6d6a0d967f07043ce)
+
+## Aanpassing
+Ik heb het formulier op een specifiek punt aan moeten passen, omdat deze anders niet correct zou werken. Zodra het formulier verstuurd wordt, komt er een ander venster in beeld met het bericht "Check uw email". Deze zat eerst op de button zelf en veranderde een aantal classes op basis van een `on:click` event.
+
+```html
+<Button btnType="submit" on:click={toggleLogin} {btnText}></Button>
+```
+
+Dit component wordt niet gezien als button, maar als verzameling van elementen. Daarom heeft het neerzetten van een on:click geen zin in dit geval. Ik heb dit opgelost door een `on:submit` eventlistener te gebruiken op het formulier zelf. Deze verandert nog steeds een aantal classes, maar omdat het hier gaat om een form html element i.p.v. een verzameling van elementen werkt de eventlistener hier wel.
+
+```html
+<form action={formAction} method={formMethod} use:enhance={handleSubmit} class:showLogin={showLogin} on:submit={toggleLogin}>
+```
+[Formulier verify fix](https://github.com/Tristandemuijnck/dont-repeat-yourself-component-library/commit/5d0ca378b5db07f71a116c3577607e2f510e82fa)
