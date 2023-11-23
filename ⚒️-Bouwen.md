@@ -30,3 +30,32 @@ Ook heb ik de connectie en benodigde session checkers voor Supabase in de code v
 # 🗝️ Login
 De login functie omvat een formulier waar de gebruiker een email invult en het formulier verstuurd. Op het moment van versturen ontvangt de gebruiker een email met daarin een magic-link om in te loggen op de website. Dit zorgt ervoor dat er minder veiligheidsrisico's verbonden zitten aan het inloggen, omdat er geen wachtwoorden worden opgeslagen in de database.  
 
+Het loginformulier verschilt van de vorige iteratie van dit project, omdat er nu gebruik wordt gemaakt van atomic design om het formulier in elkaar te zetten. Dit heeft ervoor gezorgd dat ik kleine aanpassingen moest doen om het formulier weer werkend te krijgen.
+
+Ik maak nu gebruik van het LoginForm organism i.p.v. het formulier voluit de schrijven.
+
+```html
+<LoginForm formAction="?/send-magiclink" formMethod="POST" btnText="Inloggen"></LoginForm>
+```
+
+FormAction, formMethod en btnText zijn hierbij variables die kunnen worden aangepast naar de benodigdheden van het formulier. Het organism LoginForm bestaat dan vervolgens weer uit een FormField molecule en een Button atom.
+
+```html
+<form action={formAction} method={formMethod} use:enhance={handleSubmit} class:showLogin={showLogin}>
+	<div class="form-content">
+		<FormField
+			iconSrc="/images/icons/email.svg"
+			labelFor="email"
+			labelText="Emailadres"
+			inputType="text"
+			inputPlaceholder="Vul hier uw emailadres in"
+			inputName="email"
+			inputId="email"
+		></FormField>
+	</div>
+
+	<Button btnType="submit" on:click={toggleLogin} {btnText}></Button>
+</form>
+```
+Als er nu een extra formfield nodig is kan deze simpel worden toegevoegd. Deze manier van werken zorgt ervoor dat code niet onnodig herhaald wordt. Ook zorg je er zo voor dat de styling overal hetzelfde blijft en je deze makkelijk kunt aanpassen.
+
