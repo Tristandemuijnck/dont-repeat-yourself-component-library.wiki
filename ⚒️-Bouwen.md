@@ -1,4 +1,4 @@
-# Setup 🏗️
+# 🏗️ Setup 
 De bouwfase is begonnen met het opzetten van de codebase. Ik zorg ervoor dat de juiste file structuur wordt gebruikt en ik installeer de laatste versie van Svelte.
 
 ```
