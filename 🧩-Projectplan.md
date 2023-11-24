@@ -1,4 +1,8 @@
-Dit project is begonnen met het maken van een projectplan. Hierin omschrijven we wat we van plan zijn binnen iedere fase van de dev life-cycle. 
+Dit project is begonnen met het maken van een projectplan. We hebben de devlife-cycle besproken in teams.
+
+![image](https://github.com/Tristandemuijnck/dont-repeat-yourself-component-library/assets/112861166/0cae2895-980a-4e90-9a7b-b8e73d64c1f6)
+
+Hieronder omschrijven we wat we van plan zijn binnen iedere fase van de dev life-cycle. 
 
 # Analyseren
 Tijdens de analysefase beginnen we met het inventariseren van gegeven feedback gedurende de vorige sprint review met de opdrachtgever. Aan de hand van deze inventarisatie kunnen we nieuwe taken opzetten en verdelen.
