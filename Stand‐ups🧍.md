@@ -1,5 +1,16 @@
 # Stand ups
 
+## 20 november
+
+Omdat we maandag niet aanwezig waren op school hebben we wel een korte bespreking gehouden over wat we tijdens dit project anders willen doen. Hieruit kwam dat we meer met labels willen gaan werken, en het projectboard anders willen gaan indelen voor meer structuur.
+
+![image](https://github.com/Tristandemuijnck/dont-repeat-yourself-component-library/assets/112861166/b8ad29eb-b10d-4ef4-abb6-ead22cc2656f)
+
+![image](https://github.com/Tristandemuijnck/dont-repeat-yourself-component-library/assets/112861166/bb4e5cea-8d26-4c2e-8d6e-94306d2eee78)
+
+![image](https://github.com/Tristandemuijnck/dont-repeat-yourself-component-library/assets/112861166/179f1386-22d6-4d62-b477-9c34d631205f)
+
+
 ## 22 november 2023
 
 * Wat heb je gister gedaan?
