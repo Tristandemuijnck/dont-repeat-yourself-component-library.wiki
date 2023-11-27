@@ -12,3 +12,6 @@ Wij maken gebruik van Open Sans als font-family. Open Sans heeft een TrueType fo
 Bij Open Sans zijn de volgende variable axes beschikbaar: 
 - Width
 - Height
+
+<img width="600" alt="image" src="https://github.com/Tristandemuijnck/dont-repeat-yourself-component-library/assets/43402897/b197449c-f2a4-40ec-ab3a-2b1a3b3e6a9d">
+
