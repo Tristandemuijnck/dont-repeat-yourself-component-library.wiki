@@ -45,29 +45,32 @@ We hebben gezamelijk code conventies afgesproken, een projectboard gemaakt en de
 We proberen Atomic design toe te passen waar mogelijk. Tristan zijn component heeft al atomic design toegepast. Demi gaat de lijsten veranderen in atoms. Amir heeft linkjes in atoms veranderd.
 
 
-## 24 november 2023
+## 29 november 2023
 
 * Wat heb je gister gedaan?
 
-**Amir:** 
+Vandaag hebben we een afspraak met Irene gemaakt voor dinsdag 5 december. 
 
-**Demi:** 
+**Amir:** Amir heeft gister geprobeerd verder te gaan met het component, maar hij bleef een foutcode krijgen. 
 
-**Tristan:** 
+**Demi:** Demi is verder gegaan met het ophalen van de tags. de query staat nu in een aparte map. Ze heeft ook last van een foutcode.
+
+**Tristan:** Tristan heeft het hele uploadformulier opnieuw gemaakt.
 
 * Wat ga je de komende dagen/vandaag doen?
 
+Vandaag gaan we verder een kampvuursessie doen om te reflexteren op ons werk.
 
-**Amir:**
+**Amir:** Amir gaat verder met de layout van het component. Hij heeft een for each loop nodig om de werkvormen te laten zien. Amir heeft hulp nodig bij het ophalen van de data.
 
-**Demi:**
+**Demi:** Ik ga vandaag de tags ophalen. Demi hoopt vandaag aan de filter functie te kunnen beginnen.
 
-**Tristan:** 
+**Tristan:** Tristan gaat de rest van het team ondersteunen en verder met de formulieren. Hij is nu ook bezig met het refactoren van de formulier code.
 
 * Welke obstakels zijn er bij je huidige taken?
 
-**Amir:** 
+**Amir:** Amir zijn obstakels zijn de foutcode en persoonlijke omstandigheden.
 
-**Demi:** 
+**Demi:** Demi loopt tegen het ophalen van de tag data aan, waardoor ze nog niet verder kan met de filter. 
 
-**Tristan:**
+**Tristan:** Verschillende soorten data in het formulier krijgen is Tristan zijn obstakel.
