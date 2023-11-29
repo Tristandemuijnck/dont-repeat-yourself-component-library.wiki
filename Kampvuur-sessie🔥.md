@@ -1,11 +1,11 @@
 # Kampvuur sessie
 
-wat ging goed goed?
+wat ging goed goed deze sprint?
 
-Wat ging minder goed?
+Wat ging minder goed sprint?
 
-**tips en tops Amir**
+**tips en tops Amir:**
 
-**tips en tops Tristan**
+**tips en tops Tristan:**
 
-**tips en tops Demi**
+**tips en tops Demi:**
