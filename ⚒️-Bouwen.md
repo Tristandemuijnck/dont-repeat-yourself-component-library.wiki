@@ -102,3 +102,14 @@ Dit is belangrijk, omdat de <option> van het selectelement een id field en een t
 ```html
 <option value={option.id}>{option.titel}</option>
 ```
+
+Het omvormen van de keys kan gedaan worden met de `map` functie binnen javascript.
+```js
+const correctObject = oudObject.map(({
+        email: titel,
+        ...rest
+    }) => ({
+        ...rest,
+        titel
+    }))
+``` 
