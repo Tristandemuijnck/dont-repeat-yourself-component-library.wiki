@@ -90,3 +90,15 @@ Tijdens het maken van dit formulier ben ik tegen een probleem aangelopen wat bet
   - LimitedInput voegt een maxlength optie toe aan StandardInput.
 - SelectField
   - SelectField is compleet anders dan de andere input fields, omdat het hier gaat om een `<select>` i.p.v. een `<input>`. Deze SelectField gebruikt informatie afkomstig uit Hygraph om een lijst te maken met opties.
+
+Om ervoor te zorgen dat het SelectField dynamisch beschikbaar is, zal de door te geven data omgevormd moeten worden naar een specifieke format. Zo moet de array bestaan uit de volgende structuur:
+
+```js
+{id: "Foo", titel: "Bar"}
+```
+
+Dit is belangrijk, omdat de <option> van het selectelement een id field en een titel field verwacht.
+
+```html
+<option value={option.id}>{option.titel}</option>
+```
