@@ -74,3 +74,19 @@ Dit component wordt niet gezien als button, maar als verzameling van elementen. 
 <form action={formAction} method={formMethod} use:enhance={handleSubmit} class:showLogin={showLogin} on:submit={toggleLogin}>
 ```
 [Formulier verify fix](https://github.com/Tristandemuijnck/dont-repeat-yourself-component-library/commit/5d0ca378b5db07f71a116c3577607e2f510e82fa)
+
+# Upload
+Het uploadformulier wordt gebruikt om een nieuwe werkvorm te uploaden. Dit kan natuurlijk al via Hygraph zelf met een formulier, maar de opdrachtgever wil graag dat docenten die geen toegang hebben tot Hygraph zelf ook een werkvorm kunnen uploaden.
+
+## Front-end
+Ik maak nu gebruik van het UploadForm organism i.p.v. het formulier voluit de schrijven. Dit bestaat weer uit verschillende molecules en atoms.
+Tijdens het maken van dit formulier ben ik tegen een probleem aangelopen wat betreft het maken van aparte inputfield atoms. Een aantal input fields hebben meerdere attributen die meegegeven kunnen worden. Om ervoor te zorgen dat ik niet al te veel soorten atoms hoef aan te maken voor input fields heb ik er een aantal samen gegroepeerd. 
+
+- StandardInput
+  - StandardInput bevat de basis attributen, zoals type, placeholder, name, id en required.
+- FileInput
+  - FileInput bevat dezelfde attributen als een StandardInput, maar voegt hierbij accept en multiple toe. Deze twee attributen zijn belangrijk voor file input types.
+- LimitedInput
+  - LimitedInput voegt een maxlength optie toe aan StandardInput.
+- SelectField
+  - SelectField is compleet anders dan de andere input fields, omdat het hier gaat om een `<select>` i.p.v. een `<input>`. Deze SelectField gebruikt informatie afkomstig uit Hygraph om een lijst te maken met opties.
