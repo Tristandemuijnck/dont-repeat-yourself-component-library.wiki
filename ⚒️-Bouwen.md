@@ -113,3 +113,8 @@ const correctObject = oudObject.map(({
         titel
     }))
 ``` 
+
+## Directus test
+Het uploaden van het formulier, en dan het uploaden van assets specifiek, was binnen Hygraph een probleem, omdat ik een File instance Blob terugkreeg en ik niet wist hoe ik deze kon uitlezen. Ik heb vervolgens gekeken naar alternatieven voor Hygraph en ben toen bij Directus uitgekomen. Ik heb Directus 2 sprints geleden ook al gebruikt tijdens de leertaak choices-choices-the-tech-stack. Hierbij heb ik Astro in combinatie met Directus gebruikt en dat beviel mij toen erg goed.
+
+Ik heb een docker image opgezet, waardoor ik Directus lokaal kan runnen. Dit heeft als reden dat de cloud versie betaalt is. Vervolgens heb ik in de [documentatie van Directus](https://docs.directus.io/reference/files.html#upload-a-file) gezocht naar het uploaden van files. Hier kwam ik een methode tegen waarbij de Directus SDK gebruikt wordt. Na het instellen van de juiste permissions via het admin dashboard ben ik erin geslaagd om een file te uploaden naar Directus. Hiermee heb ik het eerste obstakel van het uploaden naar Hygraph al overwonnen. Nu is het zaak om de response die ik terugkrijg van het uploaden van de file, te gebruiken bij een upload met de rest van de content uit het formulier. 
